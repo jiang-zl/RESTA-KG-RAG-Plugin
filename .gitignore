@@ -1,0 +1,24 @@
+# Allow source and documentation only. Keep private backends and all runs outside this tree.
+*
+!/.gitignore
+!/README.md
+!/pyproject.toml
+!/resta/
+!/resta/**/
+!/resta/**/*.py
+!/script/
+!/script/reproduce.sh
+!/examples/
+!/examples/__init__.py
+!/examples/quickstart.py
+!/examples/offline.py
+!/examples/http_service.py
+!/examples/deepseek.py
+!/examples/reproduce.py
+!/tests/
+!/tests/test_*.py
+!/docs/
+!/docs/quickstart.md
+!/docs/integration.md
+!/docs/reproduction.md
+!/docs/development.md
