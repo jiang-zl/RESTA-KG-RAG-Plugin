@@ -20,7 +20,7 @@ encoders = ["torch>=2.5.1", "transformers>=4.44,<5", "safetensors>=0.4"]
 packages = ["resta"]
 
 [tool.hatch.build.targets.sdist]
-include = ["/resta/**/*.py", "/script/*.sh", "/.gitignore", "/docs/*.md", "/examples/*.py", "/tests/*.py", "/README.md", "/pyproject.toml"]
+include = ["/resta/**/*.py", "/script/*.sh", "/.gitignore", "/docs/*.md", "/examples/*.py", "/tests/*.py", "/README.md", "/README.zh-CN.md", "/pyproject.toml"]
 
 [tool.ruff]
 line-length = 100
